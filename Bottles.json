@@ -1,0 +1,72 @@
+[
+  {
+    "id": "WB001",
+    "name": "AquaPure Classic",
+    "brand": "AquaPure",
+    "capacity_ml": 750,
+    "material": "Stainless Steel",
+    "is_insulated": true,
+    "color": "Matte Blue",
+    "weight_g": 320,
+    "price_usd": 24.99,
+    "rating": 4.6,
+    "features": ["double-wall vacuum", "BPA-free lid", "dishwasher safe"],
+    "image": "https://example.com/images/aquapure-classic.jpg"
+  },
+  {
+    "id": "WB002",
+    "name": "FlowSport Bottle",
+    "brand": "FlowGear",
+    "capacity_ml": 600,
+    "material": "BPA-free Tritan Plastic",
+    "is_insulated": false,
+    "color": "Transparent Green",
+    "weight_g": 140,
+    "price_usd": 12.5,
+    "rating": 4.2,
+    "features": ["wide mouth", "bite valve", "lightweight"],
+    "image": "https://example.com/images/flowsport-bottle.jpg"
+  },
+  {
+    "id": "WB003",
+    "name": "Voyager Thermo",
+    "brand": "Voyager",
+    "capacity_ml": 1000,
+    "material": "Stainless Steel",
+    "is_insulated": true,
+    "color": "Graphite",
+    "weight_g": 470,
+    "price_usd": 34.0,
+    "rating": 4.8,
+    "features": ["keeps hot/cold 24h", "leak-proof cap", "non-slip base"],
+    "image": "https://example.com/images/voyager-thermo.jpg"
+  },
+  {
+    "id": "WB004",
+    "name": "EcoSip Glass",
+    "brand": "EcoSip",
+    "capacity_ml": 500,
+    "material": "Tempered Glass (silicone sleeve)",
+    "is_insulated": false,
+    "color": "Clear with Grey Sleeve",
+    "weight_g": 380,
+    "price_usd": 18.75,
+    "rating": 4.4,
+    "features": ["glass safe taste", "silicone sleeve", "microwave safe (no lid)"],
+    "image": "https://example.com/images/ecosip-glass.jpg"
+  },
+  {
+    "id": "WB005",
+    "name": "PocketHydro",
+    "brand": "MiniHydro",
+    "capacity_ml": 350,
+    "material": "Aluminum",
+    "is_insulated": false,
+    "color": "Red",
+    "weight_g": 110,
+    "price_usd": 9.99,
+    "rating": 4.0,
+    "features": ["compact", "carabiner loop", "budget-friendly"],
+    "image": "https://example.com/images/pockethydro.jpg"
+  }
+]
